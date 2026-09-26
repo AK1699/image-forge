@@ -44,4 +44,19 @@ references and neighbours. Providers implement
 placeholder PNGs so the whole architecture is provable before a real image
 API is configured.
 
+## Manual workflow (until a real provider is connected)
+
+```bash
+python3 -m imageforge export-prompts <project_dir>
+# → reports/manual-prompts.md: effective prompt + negative prompt per scene.
+#   Generate each image in any tool, save as images/incoming/scene-001.png
+#   (png/jpg/webp), then:
+python3 -m imageforge ingest <project_dir>              # all scenes
+python3 -m imageforge ingest <project_dir> --scene scene-003   # redo one
+```
+
+Ingested images get the same validation, traceability (provider `manual`),
+manifest and image package as automated generation — downstream modules see
+no difference.
+
 Tests: `python3 -m unittest discover tests` (stdlib only).

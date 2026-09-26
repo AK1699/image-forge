@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from imageforge import authority, pipeline  # noqa: E402
+from imageforge import authority, manual, pipeline  # noqa: E402
 from imageforge.errors import PackageInvalid, blockers  # noqa: E402
 from imageforge.package_io import load_package  # noqa: E402
 from imageforge.providers import get_provider  # noqa: E402
@@ -158,6 +158,57 @@ class TestFullRun(unittest.TestCase):
                                       get_provider("mock"))
         self.assertEqual(rec["scene_id"], "scene-005")
         self.assertEqual(rec["validation"]["status"], "pass")
+
+
+class TestManualWorkflow(unittest.TestCase):
+    def setUp(self):
+        self.tmp = make_project()
+        self.package = json.loads(FIXTURE.read_text())
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def _drop_incoming(self, scene_id, content_tag="v1"):
+        from imageforge.providers.mock import write_png
+        incoming = self.tmp / manual.INCOMING_DIR
+        incoming.mkdir(parents=True, exist_ok=True)
+        shade = sum(ord(c) for c in scene_id + content_tag) % 255
+        write_png(incoming / f"{scene_id}.png", 108, 192, (shade, shade, shade))
+
+    def test_export_prompts(self):
+        path, count = manual.export_prompts(self.tmp)
+        self.assertEqual(count, self.package["scene_count"])
+        text = path.read_text()
+        for scene in self.package["scenes"]:
+            self.assertIn(scene["scene_id"], text)
+        self.assertIn("Negative prompt", text)
+
+    def test_ingest_full_and_single_scene(self):
+        for scene in self.package["scenes"]:
+            self._drop_incoming(scene["scene_id"])
+        manifest, image_package = manual.ingest(self.tmp)
+        self.assertEqual(image_package["status"], "pass")
+        self.assertTrue(all(r["provider"] == "manual" for r in manifest["images"]))
+        for rec in manifest["images"]:
+            self.assertTrue((self.tmp / rec["file"]).exists())
+            self.assertIn("generation_id", rec)
+        # targeted manual regeneration: only scene-002 changes
+        before = {r["scene_id"]: r["sha256"] for r in manifest["images"]}
+        self._drop_incoming("scene-002", content_tag="v2")
+        manifest2, _ = manual.ingest(self.tmp, "scene-002")
+        after = {r["scene_id"]: r["sha256"] for r in manifest2["images"]}
+        self.assertNotEqual(before["scene-002"], after["scene-002"])
+        for sid in before:
+            if sid != "scene-002":
+                self.assertEqual(before[sid], after[sid])
+        rec = next(r for r in manifest2["images"] if r["scene_id"] == "scene-002")
+        self.assertEqual(rec["regeneration_count"], 1)
+
+    def test_ingest_missing_image_is_a_blocker(self):
+        self._drop_incoming("scene-001")
+        with self.assertRaises(PackageInvalid) as ctx:
+            manual.ingest(self.tmp)
+        self.assertTrue(any(i.code == "image-missing" for i in ctx.exception.issues))
 
 
 class TestErrorPaths(unittest.TestCase):

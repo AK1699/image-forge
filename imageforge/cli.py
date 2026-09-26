@@ -4,12 +4,14 @@ Usage:
   python3 -m imageforge validate <project_dir>
   python3 -m imageforge run <project_dir> [--provider mock]
   python3 -m imageforge regenerate <project_dir> <scene_id> [--provider mock]
+  python3 -m imageforge export-prompts <project_dir>
+  python3 -m imageforge ingest <project_dir> [--scene scene-003]
 """
 
 import argparse
 import sys
 
-from . import pipeline
+from . import manual, pipeline
 from .errors import PackageInvalid, blockers
 from .package_io import load_package
 
@@ -47,6 +49,24 @@ def cmd_regenerate(args):
           f"continuity: {rec['continuity_validation']['status']}")
 
 
+def cmd_export_prompts(args):
+    path, count = manual.export_prompts(args.project_dir)
+    print(f"✓ wrote {count} scene prompts to {manual.PROMPTS_MD}")
+    print(f"  generate each image by hand, save as {manual.INCOMING_DIR}/<scene_id>.png,")
+    print(f"  then run: python3 -m imageforge ingest {args.project_dir}")
+
+
+def cmd_ingest(args):
+    manifest, image_package = manual.ingest(args.project_dir, args.scene)
+    which = args.scene or f"all {manifest['scene_count']} scenes"
+    print(f"✓ ingested {which} (provider: manual)")
+    print(f"✓ image package: {pipeline.IMAGE_PACKAGE_PATH} [{image_package['status']}]")
+    for rec in manifest["images"]:
+        if rec["validation"]["status"] == "fail":
+            fails = [c for c in rec["validation"]["checks"] if c["status"] == "fail"]
+            print(f"  ✗ {rec['scene_id']}: " + "; ".join(f"{c['check']} ({c['detail']})" for c in fails))
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="imageforge")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -59,6 +79,13 @@ def main(argv=None):
             p.add_argument(e)
         p.add_argument("--provider", default="mock")
         p.set_defaults(func=fn)
+    p = sub.add_parser("export-prompts")
+    p.add_argument("project_dir")
+    p.set_defaults(func=cmd_export_prompts)
+    p = sub.add_parser("ingest")
+    p.add_argument("project_dir")
+    p.add_argument("--scene", default=None, help="ingest only this scene_id (manual regeneration)")
+    p.set_defaults(func=cmd_ingest)
     args = parser.parse_args(argv)
     try:
         args.func(args)
