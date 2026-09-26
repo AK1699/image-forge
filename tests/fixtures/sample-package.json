@@ -1,0 +1,1162 @@
+{
+  "project_id": "STORY-0001",
+  "story_id": "STORY-0001",
+  "request": "Create a unique 60-second emotional story for Gen-Z.",
+  "title": "Panel Six",
+  "generated": "2026-09-26T21:35:38",
+  "scene_count": 8,
+  "visual_bible": {
+    "medium": "watercolor illustration",
+    "rendering": "soft watercolor rendering, emotionally expressive but restrained; ink elements (the zine page, brush strokes, pen lines) rendered crisper than their surroundings so drawn linework reads as the sharpest thing in every frame",
+    "palette": [
+      "Velvet Ink Black (#1a1817) — Theo's brush ink, the zine linework, photocopier toner and pen jars; the densest value in the film — reserve true black for made marks (ink, toner, linework) so drawing always reads as the most vivid thing in frame",
+      "Winter Slate Blue (#7c8fa3) — cold midwinter window light, daylight wall shadows, the overcast sky slice, night-scene phone glow (lightened toward #b9c6d4); dominates day scenes and grief beats 1–5, always muted and greyed, never saturated",
+      "Lamp Amber (#c98d4b) — the brass anglepoise lamp's warm tungsten pool on the tabletop, the honey-toned scuffed table wood, warm skin modelling on hands; a single warm island against the blue — grows in presence from scene 6 and balances the blue at dusk in scene 8",
+      "Mustard Ochre (#c9a13b) — the accent of the two hands' shared life: Theo's lopsided hand-thrown mug, the washi-tape band on Mia's fineliner, her ochre wool socks; small deliberate touches only, never large fields",
+      "Worn Olive (#6b6f4e) — Mia's padded jacket (library scene, then hung on Theo's chair), muted textile greens in bedding and placemats; earthy mid-tone that keeps the flat's soft goods quiet",
+      "Oxblood Brown (#6e3b32) — Theo's lacquered brush handle, the bentwood chair, drawer wood and shelf edges; warm dark earth accents that anchor 'his side' of the table",
+      "Paper Cream (#efe8d8) — the off-white cartridge paper of the zine page, photocopy stock, mug interiors and the beige paper ground itself; the blank half of panel six should read as this untouched cream — absence rendered as unpainted paper"
+    ],
+    "paper_texture": "light beige textured paper",
+    "illustration_style": "minimal vintage storybook aesthetic",
+    "caption_typography": "handwritten-looking floating captions, no speech bubbles",
+    "aspect_ratio": "9:16",
+    "composition_rules": [
+      "Cinematic composition in vertical 9:16 short-form video framing; every key detail must stay legible at phone size",
+      "Stay close: favour tight shots of hands, table surfaces and objects; the wider room appears only as soft-focus context at frame edges",
+      "Two-light logic in the flat: cold slate-blue window light from one side versus the single warm amber lamp pool — faces and hands are modelled by whichever they lean toward, no overhead light ever",
+      "Use the vertical frame's thirds deliberately: hands and made marks in the central band, environmental grief signals (drawer gap, second chair, mug shelf) held in the upper or lower third as quiet recurring corners of frame",
+      "The table's two sides are a fixed axis: Mia's side and Theo's side keep consistent screen positions across all flat scenes, so intrusions across the axis (taking his brush, her jacket on his chair) read compositionally",
+      "Macro insets on ink: interrupted brush line, the practice strokes, the panel-six seam — filling most of the frame width, rendered crisp against soft watercolor surroundings",
+      "Night scenes are single-source: the phone screen is the only light, a blue-white pool on face and hands against near-black wash",
+      "Library scenes switch to flat, even, shadowless fluorescent white-green — deliberately the least atmospheric compositions in the film, symmetrical and frontal",
+      "Negative space is narrative: unpainted paper-cream areas (the blank half of panel six, the empty chair, the white sky) are left as bare paper, not filled in"
+    ],
+    "recurring_motifs": [
+      "The interrupted brush stroke tapering into bare paper — echoed later by Mia's brush hovering a millimetre above the page",
+      "The seam where velvet brush-black meets thin scratchy fineliner line — the film's closing image, foreshadowed wherever two linework styles share a surface",
+      "Objects in pairs with one half unused: two chairs, two pen jars, two mugs, two placemats — his half always slightly dusted, frozen, or set aside",
+      "The drawer left not-quite-shut, its dark gap recurring at frame edge like a held breath",
+      "Hands as the emotional close-up subject: ink-smudged fingers, mimicked wrist flicks, steadying palms — faces often cropped or turned away",
+      "The blue-white phone glow replaying Theo's drawing hand — the archive of the dead as a light source",
+      "Warm amber lamp pool versus cold blue window: the emotional temperature gauge of every flat scene, resolving to balance at dusk",
+      "Repetition with drift: the same strokes, mugs, and table setups recurring with small deliberate changes that carry the story"
+    ],
+    "style_keywords": [
+      "soft watercolor illustration",
+      "minimal vintage storybook aesthetic",
+      "muted earthy palette",
+      "light beige textured paper grain",
+      "cinematic vertical 9:16 framing",
+      "cold blue window light against warm tungsten lamp glow",
+      "crisp black ink linework detail"
+    ],
+    "negative_keywords": [
+      "speech bubbles",
+      "photorealism",
+      "harsh saturated colours",
+      "text inside the illustration",
+      "neon colours",
+      "digital airbrush smoothness",
+      "3D render look",
+      "anime style",
+      "overhead room lighting",
+      "cluttered wide shots"
+    ],
+    "source_preset": "vintage-watercolor-storybook"
+  },
+  "scenes": [
+    {
+      "scene_id": "scene-001",
+      "scene_number": 1,
+      "duration_seconds": 8,
+      "image_prompt": "Medium close-up, eye level, cinematic vertical 9:16 framing. Mia, a 22-year-old artist, 165 cm with a slight build and narrow shoulders, oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, a small chapped-lip bite mark on the lower lip, jet-black hair blunt-cut to collarbone length with a grown-out curtain fringe worn loose and tucked behind her right ear, two small silver hoop earrings in the left ear and one in the right, a black elastic hair tie on her left wrist, a grey-black ink smudge on the side of her right middle finger, short unpainted fingernails with a slightly ink-stained right thumbnail, wearing an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee and thick ochre-yellow wool socks, no shoes. She sits at her near side of the kitchen table, shoulders hunched and curled inward over her own sketchbook, drawing with her right hand, a steaming mug of tea beside her; her expression is contained and quiet, eyes deliberately sliding past the shut drawer under the far side of the table rather than landing on it. Her mug is a straight-sided glossy dark bottle-green machine-made mug with a white interior and a small white chip on the rim near the handle; on the open cupboard shelf behind her, returned unused, sits a hand-thrown slightly lopsided matte mustard-yellow mug with visible throwing rings, a thick uneven handle and a thumb-dent near the base. Setting: one corner of a small city flat — a small square wooden kitchen table with a warm honey-toned scuffed top set against the wall under a single sash window, a shallow drawer built into the table on the far side (fully shut), two mismatched chairs facing each other across it — a plain painted-black kitchen chair on her near side, a curved-back bentwood chair with a worn cane seat on the far side — two glass jam-jar pen jars side by side at the centre of the table (his jar holding worn brushes with dark lacquered handles, dried black ink drips fossilised down its outside glass and a fine film of dust on its rim; her jar clean glass holding matte-black fineliners, grey pencils and one pen banded with mustard-yellow washi tape), a paint-stained canvas placemat on the far side and a clean grey placemat on the near side, an anglepoise table lamp with a dented brass shade clamped to the table's window corner, lamp switched off. Out-of-focus brick of the building opposite and a slice of white winter sky through the window, condensation and a thin margin of frost on the lower window panes, midwinter, overcast day. Lighting: cold slate-blue midwinter daylight from the single window dominates, lamp off, no overhead light, colours desaturated. Composition: hands, mugs and tabletop in the central band of the vertical frame; the empty bentwood chair and his dusted pen jar held soft in the upper third; paired objects with one half unused and frozen. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, a second person present, any man in the room, warm lamp glow, lit table lamp, tears, crying, open drawer",
+      "caption": "some habits don't know he's gone.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "medium close-up",
+        "angle": "eye level",
+        "composition": "Vertical 9:16; hands, mugs and tabletop in the central band; the empty bentwood chair and his dusted pen jar held soft in the upper third; cold slate-blue window light dominates, lamp off, colours desaturated"
+      },
+      "lighting": "day, Overcast white sky; condensation and a thin margin of frost on the lower window panes, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Mia core outfit: oversized charcoal-grey ribbed jumper with cuffs pushed to elbows, white crew-neck t-shirt at collar, black straight-leg jeans with worn left knee, ochre-yellow wool socks, no shoes",
+        "Mia: jet-black blunt-cut collarbone hair with grown-out curtain fringe, tucked behind right ear; tired violet shadows under dark brown eyes; ink smudge on right middle finger",
+        "Table axis: her plain painted-black chair and clean grey placemat on the near side; his bentwood chair with worn cane seat, paint-stained placemat and drawer on the far side",
+        "His pen jar dusted on the rim with all brushes present and dried ink drips down the glass; her jar clean",
+        "Mustard-yellow hand-thrown mug back on the shelf unused; green mug with rim chip in use",
+        "Drawer under his side fully shut",
+        "Cold slate-blue window light, brass lamp off, no overhead light, midwinter frost margin on lower panes"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-5",
+          "name": "The pair of mugs",
+          "shape": "Two mismatched ceramic mugs living side by side on the same cupboard shelf. Hers: straight-sided, machine-made. His: hand-thrown, slightly lopsided, with a thick uneven handle",
+          "colour": "Hers glossy dark bottle-green with a white interior; his matte mustard-yellow with visible throwing rings",
+          "condition": "Hers in daily use with a small white chip on the rim near the handle; his clean, unused, dust-free only because she still takes it down",
+          "distinctive_marks": "The rim chip on the green mug; the lopsided lean and thumb-dent near the base of the yellow mug",
+          "state_changes": [
+            {
+              "scene_number": 1,
+              "change": "Both taken down by muscle memory when making tea; the yellow mug returned to the shelf unused"
+            }
+          ],
+          "role": "The film's first grief signal: absence shown through a habit that outlived the person",
+          "state_in_scene": "Both mugs taken down from the cupboard by muscle memory; the mustard-yellow hand-thrown mug returned to the shelf unused, the green mug filled"
+        },
+        {
+          "id": "OBJ-4",
+          "name": "The two pen jars",
+          "shape": "Two identical repurposed glass jam jars, about 12 cm tall, standing side by side at the centre of the kitchen table, tools bristle-up",
+          "colour": "Clear glass. His jar: worn brushes with dark lacquered handles and dried black ink drips run down the outside glass. Her jar: matte-black fineliners, grey pencils, one mustard-washi-banded pen, clean glass",
+          "condition": "Both full and undisturbed at story start; a fine film of dust on the rim of his jar only",
+          "distinctive_marks": "The dried ink drips fossilised down the outside of his jar; the dust on his rim versus the clean rim of hers",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "His jar disturbed for the first time — the sable brush (OBJ-2) taken from it, leaving a visible gap in the bristle silhouette"
+            }
+          ],
+          "role": "The two-person table in miniature: matched containers, unmatched tools, one frozen in time",
+          "state_in_scene": "Side by side at the centre of the table, undisturbed; fine film of dust on the rim of his jar only"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "Table axis fixed for all flat scenes: Mia's side (plain black chair, clean grey placemat) faces Theo's side (bentwood chair, paint-stained placemat, drawer beneath)",
+          "His pen jar dusted with all brushes present; her jar clean",
+          "The drawer under his side is fully shut",
+          "Midwinter: cold blue window light, lamp off, no overhead light",
+          "Mia in core outfit: oversized charcoal ribbed jumper with cuffs pushed up, white t-shirt at collar, black jeans with worn left knee, ochre wool socks, no shoes"
+        ],
+        "carries_from_previous": "None — opening scene; establishes the baseline state of the flat.",
+        "neighbours": [
+          "scene-002"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-002",
+      "scene_number": 2,
+      "duration_seconds": 9,
+      "image_prompt": "Extreme close-up macro, high angle looking down into an open shallow wooden table drawer, cinematic vertical 9:16 framing. Inside the drawer: a squared-off stack of about fifteen A5 zines folded from A4 photocopies, each bound with two side staples, black-and-white photocopy toner on cheap white paper with slightly yellowing edges, soft covers and gently furred edges from handling. Lying on top of the stack: a single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid, two columns by three rows, with hand-inked panel borders and slight cockle from brush ink — five panels fully inked in bold confident velvet-black brush strokes, panel six at bottom-right half-inked, a single brush line running out mid-stroke and tapering into bare paper, its right half untouched paper-cream with faint graphite undersketch, a tiny corner-flick signature mark in the lower-right corner of panel five, a faint pale coffee ring in the lower-left margin, one soft crease across the top-left corner. The interrupted brush line fills most of the frame width, crisp velvet-black ink against soft watercolor wash. A young woman's right hand enters from the frame's lower edge, thumb hovering a breath above the blank half of panel six without touching the paper — short unpainted fingernails, a slightly ink-stained right thumbnail, a grey-black ink smudge on the side of the right middle finger, the stretched cuff of an oversized charcoal-grey ribbed wool jumper pushed up the forearm. Setting: the drawer built into the far side of a small square wooden kitchen table with a warm honey-toned scuffed top, in one corner of a small city flat, midwinter evening; slow light snow falling outside the sash window, never settling in view, window deepening to slate blue, condensation and a thin margin of frost on the lower window panes. Lighting: the anglepoise table lamp with a dented brass shade casts a single warm amber pool from the table's window corner against the deepening slate-blue window, the rest of the room falling dark, no overhead light. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, thumb touching the paper, new ink in panel six, a second person present, any man in the room, tears, crying",
+      "caption": "panel six. the last line he ever drew.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "extreme close-up (macro)",
+        "angle": "high angle, looking down into the open drawer",
+        "composition": "The interrupted brush line fills most of the frame width, crisp ink against soft watercolor wash; her hovering thumb enters from the frame's lower edge; the brass lamp's warm pool from the table corner against a deepening slate-blue window"
+      },
+      "lighting": "evening, Overcast; slow light snow falling outside the window, never settling in view, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Zine page fixed marks: five panels fully inked in velvet-black brush strokes; panel six half-inked with one line tapering to nothing; tiny corner-flick signature in panel five's lower-right corner; faint coffee ring in the lower-left margin; soft crease across the top-left corner",
+        "Blank half of panel six rendered as untouched paper-cream with faint graphite undersketch",
+        "Mia's hand: short unpainted fingernails, slightly ink-stained right thumbnail, grey-black ink smudge on side of right middle finger, charcoal-grey ribbed jumper cuff pushed up",
+        "Old zines: about fifteen A5 photocopied zines, two side staples each, yellowing edges, squared stack",
+        "Evening two-light logic: warm brass-lamp amber pool against deepening slate-blue window, no overhead light",
+        "The drawer ends this scene not quite shut — its dark gap persists at frame edge until scene 4"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-7",
+          "name": "The old photocopied zines",
+          "shape": "A squared-off stack of about fifteen A5 zines, each folded from A4 photocopies and bound with two side staples, sitting in the table drawer",
+          "colour": "Black-and-white photocopy toner on cheap white paper, edges yellowing slightly",
+          "condition": "Kept, not pristine: soft covers, gently furred edges from handling, the stack squared with care",
+          "distinctive_marks": "Every cover carries the same hand-lettered zine title in Theo's brush lettering with Mia's scratchy pen borders — two hands visible even on the old issues",
+          "state_changes": [
+            {
+              "scene_number": 2,
+              "change": "Revealed when the drawer is opened; the unfinished original page (OBJ-1) lies on top of the stack"
+            }
+          ],
+          "role": "Proof of the collaboration that came before — what the zine was when it was a conversation",
+          "state_in_scene": "Revealed in the open drawer: the squared stack of old photocopied zines, edges gently furred from handling"
+        },
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Lying on top of the stack; five panels inked in velvet-black brush strokes, panel six half-inked, its single brush line tapering out mid-stroke into bare paper"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "OBJ-1 fixed marks: five panels fully inked, panel six half-inked with one line tapering to nothing; Theo's tiny corner-flick signature in panel five's lower-right corner; faint coffee ring in the lower-left margin; soft crease across the top-left corner",
+          "The drawer ends the scene not quite shut — a visible dark gap that persists until scene 4",
+          "Evening light: brass lamp on as a single warm island, window slate blue, rest of the room falling dark"
+        ],
+        "carries_from_previous": "The mustard-yellow mug is back on the shelf unused; both pen jars undisturbed, dust on his jar's rim. Table axis and Mia's core outfit unchanged from scene 1.",
+        "neighbours": [
+          "scene-001",
+          "scene-003"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-003",
+      "scene_number": 3,
+      "duration_seconds": 6,
+      "image_prompt": "Close-up, low side angle across the pillow, cinematic vertical 9:16 framing, night interior. Mia, a 22-year-old artist, 165 cm with a slight build and narrow shoulders, oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, a small chapped-lip bite mark on the lower lip, jet-black hair blunt-cut to collarbone length with a grown-out curtain fringe, tonight flattened and slightly greasy against the pillow, two small silver hoop earrings in the left ear and one in the right, a black elastic hair tie on her left wrist, a grey-black ink smudge on the side of her right middle finger, short unpainted fingernails with a slightly ink-stained right thumbnail, wearing only a white crew-neck t-shirt, jumper off, lying in her low bed under rumpled white-and-grey bedding. She holds a phone above her face: a black smartphone in a clear soft case with a single hand-drawn brush-ink grinning cat sticker trapped under the case, its screen glass cracked in the top-left corner, spidering about 2 cm. Her expression is blue-lit and hollow-eyed, absorbed, watching without blinking. On the glowing phone screen, archival video paused mid-frame: a lanky young man's right drawing hand filling the clip — long fingers, ink-stained fingertips, a thin plain silver ring on the index finger, a cheap black digital watch on the left wrist at the frame edge, the frayed right cuff of a faded light-blue denim jacket at the wrist — a dead friend's hand replayed at half speed; the man himself appears nowhere in the room. Lighting: single-source night frame — the blue-white glow of the phone screen is the only light, pooling on her face and hands against a near-black watercolor wash; no lamp, no overhead light, no window light. In the darkness of the frame's lower third, just legible, the dark gap of a wooden table drawer left not quite shut, like a held breath. Setting: one corner of a small city flat at night, midwinter, overcast winter night outside and not visible in frame. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3) lightened toward #b9c6d4 for the phone glow, lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, single-source blue-white phone glow in darkness, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, lamp light, window light, daylight, any light source other than the phone screen, a man physically present in the room, a second person in the bed, readable interface text on the phone screen",
+      "caption": "i stopped remembering him. i started studying him.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "close-up",
+        "angle": "low side angle across the pillow",
+        "composition": "Single-source night frame: blue-white phone glow pooling on her face and hands against a near-black wash; the drawer gap just legible in the darkness of the lower third, like a held breath"
+      },
+      "lighting": "night, Interior darkness; overcast winter night outside, not visible in frame, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Theo appears ONLY on the phone screen: faded light-blue denim jacket with frayed right cuff, thin silver ring on right index finger, ink-stained fingertips, cheap black digital watch on left wrist",
+        "Mia night variant: white crew-neck t-shirt, jumper off, hair flattened and slightly greasy, tired violet shadows under dark brown eyes",
+        "Phone fixed marks: 2 cm spidering crack top-left of screen, brush-ink grinning cat sticker under the clear case",
+        "Single light source: blue-white phone glow only, near-black wash everywhere else",
+        "Drawer gap from scene 2 just legible in the lower-third darkness",
+        "Ink smudge on the side of Mia's right middle finger"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        },
+        {
+          "id": "CHAR-2",
+          "name": "Theo",
+          "role": "Mia's late best friend and zine co-creator. He is never physically present in the film's timeline — he appears ONLY inside archival phone photos and video clips on Mia's phone screen (scene 3), and through his belongings and linework everywhere else.",
+          "age": "23 in all archival photos and clips",
+          "face": "Warm brown skin, wide easy grin showing slightly crooked front teeth, thick dark eyebrows, short dark stubble along the jaw; in clips he laughs with his whole face, eyes creased shut",
+          "hair": "Short, dense black curls, longer on top, casually unkempt",
+          "clothing": "In all archival footage: a faded light-blue denim jacket with a frayed right cuff, worn over a washed-out black band t-shirt. Consistent across every photo and clip — the footage is from the same era.",
+          "accessories": "A thin plain silver ring on his right index finger — clearly visible in every close-up clip of his drawing hand; ink-stained fingertips on the right hand; a cheap black digital watch on the left wrist",
+          "body": "Lanky, around 183 cm in full-frame photos; large hands with long fingers; draws right-handed with a loose, confident, whole-wrist motion — the brush flick at the end of strokes is his signature gesture, mimicked by Mia in scene 4",
+          "demeanour": "In footage only: relaxed, playful, sure of himself at the table; leans back when he laughs; inks fast without hesitation. His absence everywhere outside the phone screen is the point — never show him in the present-day flat."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-6",
+          "name": "Mia's phone",
+          "shape": "A standard modern slab smartphone, roughly 15 cm, in a clear soft case",
+          "colour": "Black phone body; clear case with a single small sticker under it — a doodled grinning cat drawn in brush ink (Theo's linework)",
+          "condition": "Cracked glass in the top-left corner of the screen, spidering about 2 cm; otherwise working",
+          "distinctive_marks": "The corner crack and the hand-drawn cat sticker trapped under the clear case",
+          "state_changes": [
+            {
+              "scene_number": 3,
+              "change": "The only light source in the night scenes: screen replaying archival clips of Theo's drawing hand at half speed, its glow lighting Mia's face blue-white"
+            },
+            {
+              "scene_number": 4,
+              "change": "Propped upright against her jar on the table, paused clip on screen, used as the reference she copies stroke for stroke"
+            }
+          ],
+          "role": "The archive of the dead — where Theo still moves; the Gen-Z séance device",
+          "state_in_scene": "The only light source in the frame; replaying the clip of Theo's drawing hand at half speed, paused and replayed; cracked top-left corner catching the glow, cat sticker visible under the clear case"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "Theo appears ONLY on the phone screen, never in the present-day flat: faded light-blue denim jacket with frayed right cuff, washed-out black band t-shirt, thin silver ring on right index finger, cheap black digital watch on left wrist",
+          "Mia wears the white t-shirt in bed (jumper off), hair flattened — the bible's specified night variant",
+          "OBJ-6 fixed marks: 2 cm spidering crack top-left of screen, brush-ink grinning cat sticker under the clear case",
+          "Night scenes are single-source: the phone screen is the only light, no lamp, no overhead"
+        ],
+        "carries_from_previous": "The drawer has stayed not quite shut since scene 2, its dark gap visible. OBJ-1 lies back inside the drawer on top of the zine stack.",
+        "neighbours": [
+          "scene-002",
+          "scene-004"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-004",
+      "scene_number": 4,
+      "duration_seconds": 9,
+      "image_prompt": "Tight overhead shot, top-down on a tabletop, cinematic vertical 9:16 framing. A young woman's hands and forearms work inside a warm amber lamp pool on a small square wooden kitchen table with a warm honey-toned scuffed top: her right hand — short unpainted fingernails, a slightly ink-stained right thumbnail, a fresh grey-black ink smudge deepening on the side of the right middle finger, a black elastic hair tie on the left wrist, the stretched cuffs of an oversized charcoal-grey ribbed wool jumper pushed to the elbows — grips a loaded ink brush mid-stroke, mimicking a flick of the wrist. The brush is a short-handled size-4 round sable ink brush about 18 cm long with a fine tapered point, a dark oxblood-lacquered wooden handle worn through to pale bare wood at the grip, a lightly chewed and nicked handle end, a tarnished brass ferrule with dried black ink crust at its base and dried ink drips down one side of the handle. Taped flat to the table with masking tape at its top corners: a single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid, two columns by three rows, with hand-inked panel borders and slight cockle from brush ink — five panels fully inked in bold confident velvet-black brush strokes, panel six at bottom-right half-inked, a single brush line running out mid-stroke and tapering into bare paper, its right half untouched paper-cream with faint graphite undersketch, a tiny corner-flick signature mark in the lower-right corner of panel five, a faint pale coffee ring in the lower-left margin, one soft crease across the top-left corner; panel six carries no new ink. Taped beside it, a sheet of thin scrap bright-white printer paper covered edge to edge in repeated velvet-black brush strokes, rows of the same curves and flicks improving left to right, several balled-up crumpled failed sheets scattered nearby. A black smartphone in a clear soft case with a single hand-drawn brush-ink grinning cat sticker trapped under the case, its screen glass cracked in the top-left corner, spidering about 2 cm, is propped upright against a clean glass jam jar of matte-black fineliners, grey pencils and one pen banded with mustard-yellow washi tape; the paused clip on its glowing screen shows only a lanky young man's right drawing hand — long fingers, ink-stained fingertips, a thin plain silver ring on the index finger, the frayed right cuff of a faded light-blue denim jacket at the wrist. Beside her jar stands his: a matching glass jam jar of worn brushes with dark lacquered handles, dried black ink drips fossilised down its outside glass, a visible gap in its bristle silhouette where the sable brush was taken. Setting: one corner of a small city flat, midwinter evening, slow light snow outside the sash window, never settling in view. Lighting: the anglepoise lamp's warm amber tungsten pool models the hands, ink and paper; the propped phone's blue glow at frame edge; slate-blue window light cold at the margin; no overhead light. Composition: brush, ink, wrist and paper in the central band, tactile and close. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, a man physically present in the room, new ink inside panel six of the comic page, her face in frame, readable interface text on the phone screen",
+      "caption": "i was always good. it didn't take as long as it should.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "tight overhead montage inserts",
+        "angle": "top-down on the tabletop",
+        "composition": "Quickening tactile montage inside the lamp's amber pool: brush, ink, wrist and paper in the central band; the propped phone's blue glow at frame edge; a match cut between his panel and her imitation so close the two briefly read as one hand — and that is the point"
+      },
+      "lighting": "evening, Overcast; slow light snow outside, never settling in view, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Theo's brush fixed marks: dark oxblood handle worn to bare wood at the grip, chewed handle end, tarnished brass ferrule with dried ink crust, dried ink drips down one side",
+        "Zine page taped with masking tape at top corners; five inked panels, corner-flick signature in panel five, coffee ring, creased top-left corner; panel six still half-inked with NO new ink",
+        "His jar shows a visible gap in its bristle silhouette from this scene until scene 8; her jar clean with the mustard-washi-banded pen",
+        "Phone fixed marks: 2 cm spidering crack top-left of screen, brush-ink grinning cat sticker under the clear case; same archival clip of Theo's drawing hand as scene 3",
+        "Theo on screen only: silver ring on right index finger, ink-stained fingertips, frayed light-blue denim cuff",
+        "Mia right-handed, jumper cuffs pushed to elbows, ink smudge on right middle finger",
+        "Evening two-light logic: warm lamp amber pool against slate-blue window, no overhead light; slow light snow outside"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        },
+        {
+          "id": "CHAR-2",
+          "name": "Theo",
+          "role": "Mia's late best friend and zine co-creator. He is never physically present in the film's timeline — he appears ONLY inside archival phone photos and video clips on Mia's phone screen (scene 3), and through his belongings and linework everywhere else.",
+          "age": "23 in all archival photos and clips",
+          "face": "Warm brown skin, wide easy grin showing slightly crooked front teeth, thick dark eyebrows, short dark stubble along the jaw; in clips he laughs with his whole face, eyes creased shut",
+          "hair": "Short, dense black curls, longer on top, casually unkempt",
+          "clothing": "In all archival footage: a faded light-blue denim jacket with a frayed right cuff, worn over a washed-out black band t-shirt. Consistent across every photo and clip — the footage is from the same era.",
+          "accessories": "A thin plain silver ring on his right index finger — clearly visible in every close-up clip of his drawing hand; ink-stained fingertips on the right hand; a cheap black digital watch on the left wrist",
+          "body": "Lanky, around 183 cm in full-frame photos; large hands with long fingers; draws right-handed with a loose, confident, whole-wrist motion — the brush flick at the end of strokes is his signature gesture, mimicked by Mia in scene 4",
+          "demeanour": "In footage only: relaxed, playful, sure of himself at the table; leans back when he laughs; inks fast without hesitation. His absence everywhere outside the phone screen is the point — never show him in the present-day flat."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners; panel six still half-inked"
+        },
+        {
+          "id": "OBJ-8",
+          "name": "The practice sheet",
+          "shape": "A sheet of thin scrap printer paper taped beside the original page, plus a scatter of crumpled rejected sheets",
+          "colour": "Bright cheap white, covered edge to edge in repeated velvet-black brush strokes",
+          "condition": "Working mess: rows of the same curves and flicks repeated dozens of times, improving left to right; several balled-up predecessors nearby",
+          "distinctive_marks": "In its corner, copied without thinking, Theo's little signature corner-flick — the detail that exposes the forgery",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Created and filled during the imitation montage; failed sheets crumpled and discarded"
+            },
+            {
+              "scene_number": 5,
+              "change": "Pushed slowly off the table edge, out of frame, and abandoned"
+            }
+          ],
+          "role": "The forgery itself — technically perfect, emotionally false; rejecting it is the turn",
+          "state_in_scene": "Created this scene: scrap sheet taped beside the original, filling edge to edge with repeated brush strokes improving left to right; several crumpled failures scattered nearby"
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Theo's brush",
+          "shape": "A short-handled size-4 round sable ink brush, about 18 cm long, with a fine tapered point and a brass ferrule",
+          "colour": "Dark oxblood-lacquered wooden handle, worn through to pale bare wood at the grip; tarnished brass ferrule with a dried black ink crust at its base",
+          "condition": "Well-used and cared for: bristles still holding a point, handle end lightly chewed and nicked",
+          "distinctive_marks": "The bare-wood worn patch at the grip and the chewed handle end; dried ink drips down one side of the handle",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken from his pen jar (OBJ-4) for the first time since his death; loaded with ink repeatedly during the imitation montage"
+            },
+            {
+              "scene_number": 5,
+              "change": "Set down gently on the table exactly parallel to the zine page — laid to rest, not thrown — and never picked up again"
+            },
+            {
+              "scene_number": 8,
+              "change": "Back in his jar on the table, bristles up, among his other brushes"
+            }
+          ],
+          "role": "Theo's hand made tangible; the instrument of the near-forgery, retired in the story's turning point",
+          "state_in_scene": "Taken from his pen jar for the first time since his death; loaded with ink repeatedly through the montage"
+        },
+        {
+          "id": "OBJ-4",
+          "name": "The two pen jars",
+          "shape": "Two identical repurposed glass jam jars, about 12 cm tall, standing side by side at the centre of the kitchen table, tools bristle-up",
+          "colour": "Clear glass. His jar: worn brushes with dark lacquered handles and dried black ink drips run down the outside glass. Her jar: matte-black fineliners, grey pencils, one mustard-washi-banded pen, clean glass",
+          "condition": "Both full and undisturbed at story start; a fine film of dust on the rim of his jar only",
+          "distinctive_marks": "The dried ink drips fossilised down the outside of his jar; the dust on his rim versus the clean rim of hers",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "His jar disturbed for the first time — the sable brush (OBJ-2) taken from it, leaving a visible gap in the bristle silhouette"
+            }
+          ],
+          "role": "The two-person table in miniature: matched containers, unmatched tools, one frozen in time",
+          "state_in_scene": "His jar disturbed for the first time — a visible gap in the bristle silhouette where the sable brush stood"
+        },
+        {
+          "id": "OBJ-6",
+          "name": "Mia's phone",
+          "shape": "A standard modern slab smartphone, roughly 15 cm, in a clear soft case",
+          "colour": "Black phone body; clear case with a single small sticker under it — a doodled grinning cat drawn in brush ink (Theo's linework)",
+          "condition": "Cracked glass in the top-left corner of the screen, spidering about 2 cm; otherwise working",
+          "distinctive_marks": "The corner crack and the hand-drawn cat sticker trapped under the clear case",
+          "state_changes": [
+            {
+              "scene_number": 3,
+              "change": "The only light source in the night scenes: screen replaying archival clips of Theo's drawing hand at half speed, its glow lighting Mia's face blue-white"
+            },
+            {
+              "scene_number": 4,
+              "change": "Propped upright against her jar on the table, paused clip on screen, used as the reference she copies stroke for stroke"
+            }
+          ],
+          "role": "The archive of the dead — where Theo still moves; the Gen-Z séance device",
+          "state_in_scene": "Propped upright against her jar, paused clip on screen, used as the reference she copies stroke for stroke"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "OBJ-2 fixed marks: dark oxblood handle worn to bare wood at the grip, chewed handle end, tarnished brass ferrule with dried ink crust",
+          "OBJ-1 taped with masking tape at top corners; its five inked panels, corner-flick signature in panel five, coffee ring and creased corner unchanged; panel six receives NO new ink this scene",
+          "His jar keeps the visible gap in its bristle silhouette from this scene until scene 8",
+          "Mia is right-handed; two-light logic holds — warm lamp pool against slate-blue window, no overhead light"
+        ],
+        "carries_from_previous": "The page comes out of the drawer left not quite shut since scene 2. The phone clip is the same archival clip of Theo's drawing hand studied in scene 3. Ink smudge already present on Mia's right middle finger.",
+        "neighbours": [
+          "scene-003",
+          "scene-005"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-005",
+      "scene_number": 5,
+      "duration_seconds": 7,
+      "image_prompt": "Extreme close-up, eye level, in profile at table height, cinematic vertical 9:16 framing. A loaded ink brush is frozen a single millimetre above the blank half of a comic panel, its wet tapered tip and the panel's interrupted brush line sharing the frame's central band — her stopped stroke mirroring his. The brush is a short-handled size-4 round sable ink brush about 18 cm long with a fine tapered point, a dark oxblood-lacquered wooden handle worn through to pale bare wood at the grip, a lightly chewed and nicked handle end, a tarnished brass ferrule with dried black ink crust at its base and dried ink drips down one side of the handle, held in a young woman's steady right hand — short unpainted fingernails, a slightly ink-stained right thumbnail, a grey-black ink smudge on the side of the right middle finger, the stretched cuff of an oversized charcoal-grey ribbed wool jumper pushed up the forearm. Beneath the brush tip, taped flat to the table with masking tape at its top corners: a single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid, two columns by three rows, with hand-inked panel borders and slight cockle from brush ink — five panels fully inked in bold confident velvet-black brush strokes, panel six at bottom-right half-inked, a single brush line running out mid-stroke and tapering into bare paper, its right half untouched paper-cream with faint graphite undersketch, a tiny corner-flick signature mark in the lower-right corner of panel five, a faint pale coffee ring in the lower-left margin, one soft crease across the top-left corner; the brush never lands, panel six stays untouched. At the table's edge, a sheet of thin scrap bright-white printer paper covered edge to edge in repeated velvet-black brush strokes — and in its corner, copied without thinking, the same tiny corner-flick signature mark — slides slowly off the table edge, half out of frame. Her face is soft-focus beyond her hand, in profile: focus draining into quiet recognition, very still, no tears. Setting: one corner of a small city flat on a small square wooden kitchen table with a warm honey-toned scuffed top, midwinter evening, slow light snow outside the sash window, never settling in view. Lighting: the anglepoise lamp's warm amber tungsten pool models her hand, the brush and the paper; the rest of the room falls dark toward a slate-blue window; no overhead light; a long stillness. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, brush tip touching the paper, new ink in panel six, paper thrown or crumpled mid-air, a man physically present in the room, tears, crying",
+      "caption": "finished in his hand, the page would lie.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "extreme close-up",
+        "angle": "eye level, in profile at table height",
+        "composition": "The hovering brush tip and his interrupted brush line share the frame's central band — her stopped stroke mirroring his; a long stillness; lamp amber modelling her hands, the rest of the room falling dark"
+      },
+      "lighting": "evening, Overcast; slow light snow outside, never settling in view, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Panel six remains half-inked — no new mark lands on the zine page in this scene",
+        "Theo's brush fixed marks: dark oxblood handle worn to bare wood at the grip, chewed handle end, tarnished brass ferrule with dried ink crust, dried ink drips down one side; it ends this scene lying exactly parallel to the page, retired",
+        "Practice sheet carries the copied corner-flick signature and exits by sliding off the table edge, not crumpled or thrown",
+        "Zine page fixed marks unchanged: corner-flick signature in panel five, coffee ring, creased top-left corner, masking tape at top corners",
+        "Mia core outfit with charcoal jumper cuffs pushed up; ink smudge on right middle finger; right-handed",
+        "Evening two-light logic: warm lamp amber on hands, slate-blue window, no overhead light"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Still taped flat, panel six untouched — the brush stops a millimetre above the paper and never lands"
+        },
+        {
+          "id": "OBJ-8",
+          "name": "The practice sheet",
+          "shape": "A sheet of thin scrap printer paper taped beside the original page, plus a scatter of crumpled rejected sheets",
+          "colour": "Bright cheap white, covered edge to edge in repeated velvet-black brush strokes",
+          "condition": "Working mess: rows of the same curves and flicks repeated dozens of times, improving left to right; several balled-up predecessors nearby",
+          "distinctive_marks": "In its corner, copied without thinking, Theo's little signature corner-flick — the detail that exposes the forgery",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Created and filled during the imitation montage; failed sheets crumpled and discarded"
+            },
+            {
+              "scene_number": 5,
+              "change": "Pushed slowly off the table edge, out of frame, and abandoned"
+            }
+          ],
+          "role": "The forgery itself — technically perfect, emotionally false; rejecting it is the turn",
+          "state_in_scene": "Theo's corner-flick signature visible, copied unthinkingly in its corner; slid slowly off the table edge, out of frame, abandoned"
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Theo's brush",
+          "shape": "A short-handled size-4 round sable ink brush, about 18 cm long, with a fine tapered point and a brass ferrule",
+          "colour": "Dark oxblood-lacquered wooden handle, worn through to pale bare wood at the grip; tarnished brass ferrule with a dried black ink crust at its base",
+          "condition": "Well-used and cared for: bristles still holding a point, handle end lightly chewed and nicked",
+          "distinctive_marks": "The bare-wood worn patch at the grip and the chewed handle end; dried ink drips down one side of the handle",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken from his pen jar (OBJ-4) for the first time since his death; loaded with ink repeatedly during the imitation montage"
+            },
+            {
+              "scene_number": 5,
+              "change": "Set down gently on the table exactly parallel to the zine page — laid to rest, not thrown — and never picked up again"
+            },
+            {
+              "scene_number": 8,
+              "change": "Back in his jar on the table, bristles up, among his other brushes"
+            }
+          ],
+          "role": "Theo's hand made tangible; the instrument of the near-forgery, retired in the story's turning point",
+          "state_in_scene": "Set down gently on the table exactly parallel to the zine page — laid to rest, not thrown — and never picked up again"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "Panel six remains half-inked — absolutely no new mark lands on OBJ-1 in this scene",
+          "OBJ-8 carries the copied corner-flick and exits the table by sliding off its edge, not crumpled or thrown",
+          "OBJ-2 ends the scene lying exactly parallel to the page and stays retired for the rest of the film",
+          "Mia's core outfit, ink-smudged right middle finger, and the two-light evening logic unchanged"
+        ],
+        "carries_from_previous": "Same evening sitting as scene 4: page and practice sheet taped to the table, brush loaded in her hand, phone still propped with the paused clip. His jar still shows the gap where the brush was taken.",
+        "neighbours": [
+          "scene-004",
+          "scene-006"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-006",
+      "scene_number": 6,
+      "duration_seconds": 6,
+      "image_prompt": "Extreme close-up macro, slight high angle over a drawing hand, cinematic vertical 9:16 framing. A young woman's steady right hand — short unpainted fingernails, a slightly ink-stained right thumbnail, a grey-black ink smudge on the side of the right middle finger, the stretched cuff of an oversized charcoal-grey ribbed wool jumper pushed up the forearm — draws without hesitation using a slim 0.3 mm black fineliner pen about 14 cm long with a matte black hexagonal barrel, white printed size text half worn away, a band of mustard-yellow washi tape wrapped once around the middle of the barrel catching the lamp light, cap clip slightly bent, cap posted on the end. She is completing the sixth panel of a single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid, two columns by three rows, with hand-inked panel borders and slight cockle from brush ink — five panels fully inked in bold confident velvet-black brush strokes, a tiny corner-flick signature mark in the lower-right corner of panel five, a faint pale coffee ring in the lower-left margin, one soft crease across the top-left corner, masking tape at its top corners. In panel six her thin, scratchy, wiry, quick fineliner lines answer the half-drawn velvet-black brush figure — drawing the next thing, not finishing his figure — and the seam where velvet brush-black meets wiry pen line forms visibly down the middle of the panel, filling the frame width, both linework styles rendered crisp against the soft watercolor wash. On the table beside the page lies a retired short-handled size-4 round sable ink brush about 18 cm long with a fine tapered point, a dark oxblood-lacquered wooden handle worn through to pale bare wood at the grip, a lightly chewed and nicked handle end, a tarnished brass ferrule with dried black ink crust at its base and dried ink drips down one side of the handle, placed exactly parallel to the page, untouched. At the frame's upper edge, two glass jam-jar pen jars side by side: his jar of worn brushes with dark lacquered handles, dried black ink drips fossilised down its outside glass and a visible gap in its bristle silhouette; her jar clean glass holding matte-black fineliners and grey pencils, now the disturbed one. Setting: a small square wooden kitchen table with a warm honey-toned scuffed top in one corner of a small city flat, midwinter evening, slow light snow outside the sash window, never settling in view. Lighting: the anglepoise lamp's warm amber tungsten glow is now dominant on hands and paper, the window's slate blue going unnoticed at frame edge; no overhead light. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, the sable brush in her hand, her new lines resembling bold brush strokes, a man physically present in the room, hesitating or trembling hand",
+      "caption": "so i answered him instead.",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "extreme close-up (macro)",
+        "angle": "slight high angle over her drawing hand",
+        "composition": "The forming seam fills the frame width, both linework styles rendered crisp against the soft watercolor wash; lamp amber now dominant on hands and paper, the window's slate blue going unnoticed at frame edge"
+      },
+      "lighting": "evening, Overcast; slow light snow outside, never settling in view, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Fineliner fixed marks: matte black hexagonal barrel, worn white size text, single mustard-yellow washi band, bent cap clip, cap posted on the end",
+        "Her lines are thin, scratchy, wiry and quick — visibly unlike his bold velvet brush-black; the seam runs down the middle of panel six from now on",
+        "Theo's brush lies exactly parallel to the page, retired, exactly where scene 5 left it: oxblood handle worn to bare wood, chewed end, brass ferrule with ink crust",
+        "Zine page fixed marks unchanged: corner-flick signature in panel five, coffee ring, creased top-left corner, masking tape at top corners",
+        "His jar keeps the gap in its bristle silhouette; her jar is now the disturbed one",
+        "Mia's hands steady, no hesitation; ink smudge on right middle finger; charcoal jumper cuffs pushed up",
+        "Warm lamp amber dominant from this scene on, slate-blue window receding, no overhead light"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-3",
+          "name": "Mia's fineliner",
+          "shape": "A slim 0.3 mm black fineliner pen, capped, about 14 cm long, hexagonal barrel",
+          "colour": "Matte black barrel with white printed size text half worn away; a band of mustard-yellow washi tape wrapped once around the middle of the barrel",
+          "condition": "Well-used: cap clip slightly bent, tip still crisp",
+          "distinctive_marks": "The mustard-yellow washi tape band — her mark of ownership, matching nothing of Theo's",
+          "state_changes": [
+            {
+              "scene_number": 6,
+              "change": "Drawn from her own jar for the first time in the film and used to answer panel six; uncapped, cap posted on the end"
+            }
+          ],
+          "role": "Mia's own hand; choosing it over the brush is the story's decisive act",
+          "state_in_scene": "Drawn from her own jar for the first time in the film; uncapped, cap posted on the end, mustard washi band catching the lamp"
+        },
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Panel six being completed in thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line forming visibly down the middle of the panel"
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Theo's brush",
+          "shape": "A short-handled size-4 round sable ink brush, about 18 cm long, with a fine tapered point and a brass ferrule",
+          "colour": "Dark oxblood-lacquered wooden handle, worn through to pale bare wood at the grip; tarnished brass ferrule with a dried black ink crust at its base",
+          "condition": "Well-used and cared for: bristles still holding a point, handle end lightly chewed and nicked",
+          "distinctive_marks": "The bare-wood worn patch at the grip and the chewed handle end; dried ink drips down one side of the handle",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken from his pen jar (OBJ-4) for the first time since his death; loaded with ink repeatedly during the imitation montage"
+            },
+            {
+              "scene_number": 5,
+              "change": "Set down gently on the table exactly parallel to the zine page — laid to rest, not thrown — and never picked up again"
+            },
+            {
+              "scene_number": 8,
+              "change": "Back in his jar on the table, bristles up, among his other brushes"
+            }
+          ],
+          "role": "Theo's hand made tangible; the instrument of the near-forgery, retired in the story's turning point",
+          "state_in_scene": "Lying on the table exactly parallel to the page, retired, untouched"
+        },
+        {
+          "id": "OBJ-4",
+          "name": "The two pen jars",
+          "shape": "Two identical repurposed glass jam jars, about 12 cm tall, standing side by side at the centre of the kitchen table, tools bristle-up",
+          "colour": "Clear glass. His jar: worn brushes with dark lacquered handles and dried black ink drips run down the outside glass. Her jar: matte-black fineliners, grey pencils, one mustard-washi-banded pen, clean glass",
+          "condition": "Both full and undisturbed at story start; a fine film of dust on the rim of his jar only",
+          "distinctive_marks": "The dried ink drips fossilised down the outside of his jar; the dust on his rim versus the clean rim of hers",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "His jar disturbed for the first time — the sable brush (OBJ-2) taken from it, leaving a visible gap in the bristle silhouette"
+            }
+          ],
+          "role": "The two-person table in miniature: matched containers, unmatched tools, one frozen in time",
+          "state_in_scene": "Both jars in frame; hers now the disturbed one, his still showing the brush gap"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "OBJ-3 fixed marks: matte black hexagonal barrel, worn white size text, single mustard-yellow washi band, bent cap clip",
+          "Her lines are thin, scratchy, wiry and quick — visibly unlike his bold velvet brush-black; the seam runs down the middle of panel six from now on",
+          "From this scene onward Mia's shoulders stay settled back and her hands steady — no more hesitation shots",
+          "Warm lamp amber grows dominant from this scene, per the visual bible's palette arc"
+        ],
+        "carries_from_previous": "Same evening: his brush lies parallel to the page exactly where scene 5 left it; the practice sheet is gone from the table. Panel six is half-inked until her first pen stroke in this scene.",
+        "neighbours": [
+          "scene-005",
+          "scene-007"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-007",
+      "scene_number": 7,
+      "duration_seconds": 4,
+      "image_prompt": "Medium shot, frontal and symmetrical, cinematic vertical 9:16 framing, daytime interior. Mia, a 22-year-old artist, 165 cm with a slight build and narrow shoulders, oval face, winter-pale warm-beige skin, dark brown eyes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, a small chapped-lip bite mark on the lower lip, a faint cold-flush on her cheeks, jet-black hair blunt-cut to collarbone length with a grown-out curtain fringe worn loose and tucked behind her right ear, two small silver hoop earrings in the left ear and one in the right, a black elastic hair tie on her left wrist, a grey-black ink smudge on the side of her right middle finger, short unpainted fingernails with a slightly ink-stained right thumbnail, wearing a hip-length olive-green padded jacket with a high collar, horizontal quilting, matte black zip zipped to the collar, slightly greyed worn cuffs and a small grey-black ink smudge on the right cuff, over an oversized charcoal-grey ribbed wool jumper, black straight-leg jeans with a worn left knee and white low-top trainers with grey-slushed soles. She stands frontal at a large beige-grey office photocopier with a lift lid, green-glow scan bar and side output tray, working with quiet economy, composed and quietly purposeful, neither mournful nor triumphant, squaring a warm fresh stack of about twenty A5 zines folded from new photocopies — crisp bright white paper with dense black toner, each bound with two side staples — as more copies fill the output tray; on the copier glass under the lifted lid lies, face down, a single A4 sheet of heavyweight off-white cartridge paper with one soft crease across its top-left corner, the master page, the green scan bar sweeping beneath it like a slow blink. Setting: a self-service photocopying corner in a municipal public library — the photocopier against a pale institutional wall, a laminate side counter with a communal stapler on a chain and a coin payment box, a cork noticeboard layered with community flyers above the counter, grey carpet tiles, metal bookshelves out of focus in the background, no windows in frame, midwinter. Lighting: flat, even, shadowless white-green fluorescent strip lighting with no warmth — deliberately the least atmospheric composition of the film — punctuated only by the copier's moving green light bar. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, flat even white-green fluorescent light, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, readable text on the flyers or zines, warm amber lamp light, windows, window light, dramatic shadows, a man present, tears, crying",
+      "caption": "",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "medium shot with one macro insert",
+        "angle": "frontal, symmetrical",
+        "composition": "Flat, even, shadowless white-green fluorescent light — deliberately the least atmospheric composition in the film, copier centred and frontal; a single macro insert under the lid of the light bar crossing the panel-six seam; rhythmic mechanical sound replaces score"
+      },
+      "lighting": "daytime, Interior — weather not visible; Mia arrives with her jacket zipped and a faint cold-flush on her cheeks, Flat, even white-green fluorescent strip lighting with no shadows or warmth — the least sentimental light in the film — punctuated by the copier's moving light bar sweeping under the lid",
+      "continuity_anchors": [
+        "Library light is flat white-green fluorescent with no shadows or warmth — no lamp amber, no window blue; only scene outside the flat",
+        "Mia's jacket fixed marks: olive green, horizontal quilting, matte black zip, high collar, small ink smudge on the right cuff; white low-top trainers with grey-slushed soles",
+        "Zine copies: crisp bright white paper, dense black toner, two staples per spine, warm squared stack of about twenty",
+        "The master page on the glass is the same A4 cartridge sheet with the soft crease across its top-left corner, panel six complete since scene 6",
+        "Mia's face without violet shadows from scene 6 onward, faint cold-flush on cheeks; ink smudge still on right middle finger",
+        "Jet-black blunt-cut collarbone hair with grown-out curtain fringe, tucked behind right ear"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Masking tape removed; laid face down on the photocopier glass, physically unchanged — now the master for the copies"
+        },
+        {
+          "id": "OBJ-9",
+          "name": "The finished zine copies",
+          "shape": "A fresh stack of about twenty A5 zines, folded from warm new photocopies, each bound with two side staples",
+          "colour": "Crisp bright white paper, dense black toner; the panel-six seam of brush-black meeting thin pen line legible on the final page of every copy",
+          "condition": "Brand new, warm from the copier, squared into a neat stack",
+          "distinctive_marks": "Two staples through every spine — 'two staples through pages made by two different hands'; the top copy hand-addressed to a friend in Mia's scratchy fineliner",
+          "state_changes": [
+            {
+              "scene_number": 7,
+              "change": "Created: copies fill the copier tray, are squared, folded and stapled twice each"
+            },
+            {
+              "scene_number": 8,
+              "change": "Stacked by the flat's front door ready to be given away, the addressed copy on top"
+            }
+          ],
+          "role": "Grief converted into circulation — the zine returned to what a zine is for",
+          "state_in_scene": "Created this scene: warm copies filling the output tray, folded, squared into a neat stack, each bound with two side staples"
+        },
+        {
+          "id": "OBJ-10",
+          "name": "Mia's jacket",
+          "shape": "A hip-length padded jacket with a high collar and horizontal quilting",
+          "colour": "Olive green with matte black zip and slightly greyed, worn cuffs",
+          "condition": "Everyday-worn, lived in",
+          "distinctive_marks": "A small grey-black ink smudge on the right cuff",
+          "state_changes": [
+            {
+              "scene_number": 7,
+              "change": "Worn by Mia to and inside the library"
+            },
+            {
+              "scene_number": 8,
+              "change": "Hangs on the back of Theo's chair at the kitchen table — the first thing of hers ever to occupy his side"
+            }
+          ],
+          "role": "The final image's quiet second signal: the room is being lived in again",
+          "state_in_scene": "Worn by Mia, zipped to the high collar"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-2",
+        "name": "Public library — photocopier corner",
+        "description": "A self-service copying corner in a municipal public library. Fixed facts: one large beige-grey office photocopier with a lift lid, green-glow scan bar and side output tray, standing against a pale institutional wall; a laminate side counter with a communal stapler on a chain and a coin/card payment box; a cork noticeboard above the counter layered with community flyers; grey carpet tiles; metal bookshelves visible out of focus in the background. No windows in frame.",
+        "lighting": "Flat, even white-green fluorescent strip lighting with no shadows or warmth — the least sentimental light in the film — punctuated by the copier's moving light bar sweeping under the lid",
+        "season": "Midwinter",
+        "weather_default": "Interior, weather not visible; Mia arrives with her olive jacket zipped and faint cold-flush on her cheeks",
+        "time_variants": "Daytime — the only time this location appears; steady fluorescent light identical at any hour."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "Library light is flat white-green fluorescent with no shadows or warmth — no lamp amber, no window blue",
+          "OBJ-9 fixed marks: bright white paper, dense black toner, two staples per spine, the panel-six seam legible on the final page of every copy",
+          "OBJ-10 fixed marks: olive green, horizontal quilting, matte black zip, small ink smudge on the right cuff",
+          "This is the only scene outside the flat and the only daytime-fluorescent look in the film"
+        ],
+        "carries_from_previous": "OBJ-1 has been complete since scene 6: panel six finished, the brush-black/fineliner seam running down its middle; masking tape now removed. The persistent ink smudge remains on Mia's right middle finger.",
+        "neighbours": [
+          "scene-006",
+          "scene-008"
+        ]
+      }
+    },
+    {
+      "scene_id": "scene-008",
+      "scene_number": 8,
+      "duration_seconds": 11,
+      "image_prompt": "Extreme close-up, long static hold, eye level and frontal, cinematic vertical 9:16 framing, dusk. Pinned flat to the wall above a kitchen table with a single brass drawing pin through its top margin: a single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid, two columns by three rows, with hand-inked panel borders and slight cockle from brush ink — five panels fully inked in bold confident velvet-black brush strokes, a tiny corner-flick signature mark in the lower-right corner of panel five, a faint pale coffee ring in the lower-left margin, one soft crease across the top-left corner — and in panel six, filling the frame's central band and legible at phone size, the finished panel: bold velvet-black brush lines meeting thin, scratchy, wiry fineliner lines across one unmistakable seam running down the middle of the panel, the exact point where one hand stopped and another, different hand began, both linework styles rendered crisp against the soft watercolor wash, the seam left deliberately unhidden. Below and around the page at the frame edges, soft: a small square wooden kitchen table with a warm honey-toned scuffed top, two glass jam-jar pen jars side by side at its centre — his jar of worn brushes with dark lacquered handles and dried black ink drips fossilised down its outside glass, its bristle silhouette complete again with the oxblood-handled sable brush back among them bristles up; her jar clean glass holding matte-black fineliners, grey pencils and one pen banded with mustard-yellow washi tape — and two mismatched chairs facing each other, a plain painted-black kitchen chair and a curved-back bentwood chair with a worn cane seat, a hip-length olive-green padded jacket with a high collar, horizontal quilting, matte black zip, slightly greyed worn cuffs and a small grey-black ink smudge on the right cuff hanging on the back of the bentwood chair. In a lower-third glimpse near the front door: a fresh squared stack of about twenty A5 zines folded from new photocopies, crisp bright white paper with dense black toner, each bound with two side staples, waiting on the doormat spot to be given away. At the very edge of frame, soft-focus and peripheral, Mia, a 22-year-old artist with jet-black hair blunt-cut to collarbone length with a grown-out curtain fringe, wearing an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee and thick ochre-yellow wool socks, no shoes, moves easily through the room, soft and unhurried, at rest. Setting and lighting: one corner of a small city flat at dusk in midwinter — deep indigo winter sky through the single sash window with a thin margin of frost on the lower panes, still air, no snow — and the anglepoise lamp's warm amber tungsten pool balanced with the indigo window for the first time, the room reading settled, neither cold nor dim, no overhead light. Watercolor illustration in a minimal vintage storybook aesthetic: soft watercolor rendering, emotionally expressive but restrained, with ink elements rendered crisper than their surroundings so drawn linework reads as the sharpest thing in the frame; muted earthy palette of velvet ink black (#1a1817) reserved for made marks, winter slate blue (#7c8fa3), lamp amber (#c98d4b), mustard ochre (#c9a13b), worn olive (#6b6f4e), oxblood brown (#6e3b32) and paper cream (#efe8d8); light beige textured paper ground. Style keywords: soft watercolor illustration, minimal vintage storybook aesthetic, muted earthy palette, light beige textured paper grain, cinematic vertical 9:16 framing, cold blue window light against warm tungsten lamp glow, crisp black ink linework detail.",
+      "negative_prompt": "speech bubbles, photorealism, harsh saturated colours, text inside the illustration, neon colours, digital airbrush smoothness, 3D render look, anime style, overhead room lighting, cluttered wide shots, any readable text, lettering, typography, captions, subtitles, watermarks or signatures rendered in the image, readable handwriting on the top zine copy, a man present in the room, snow falling, text card, music notation, Mia's face in sharp focus at frame centre",
+      "caption": "",
+      "caption_style": "handwritten-looking floating captions, no speech bubbles",
+      "aspect_ratio": "9:16",
+      "camera": {
+        "shot": "extreme close-up, long static hold",
+        "angle": "eye level, frontal on the pinned page",
+        "composition": "Tight vertical framing: the panel-six seam legible at phone size in the central band; the addressed stack by the door glimpsed in a lower-third beat before the hold; deep indigo window and warm lamp amber balanced for the first time — the room reads settled, neither cold nor dim; no text card, no music swell"
+      },
+      "lighting": "dusk, Deep indigo winter sky through the window; frost margin on the lower panes; still air, no snow, The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+      "continuity_anchors": [
+        "Zine page pinned with a single brass drawing pin through the top margin; fixed marks unchanged: corner-flick signature in panel five, coffee ring, creased top-left corner",
+        "Panel six seam: bold velvet-black brush lines meeting thin scratchy wiry fineliner lines down the middle of the panel — same seam as scenes 6 and 7",
+        "Theo's brush back in his jar, bristles up — his jar's bristle silhouette whole for the first time since scene 4",
+        "Olive jacket with ink-smudged right cuff hangs on the bentwood chair — the only intrusion onto his side of the table axis",
+        "Zine copies from scene 7: bright white paper, dense black toner, two staples per spine, squared stack by the front door",
+        "Dusk light: deep indigo window and warm lamp amber in balance, no overhead light, frost margin on lower panes",
+        "Mia in core outfit with ochre-yellow wool socks, no shoes, peripheral at frame edge"
+      ],
+      "character_references": [
+        {
+          "id": "CHAR-1",
+          "name": "Mia",
+          "role": "Protagonist — a young artist living alone in the flat she shared with her late best friend; she finds, nearly forges, and finally answers his unfinished zine page.",
+          "age": "22 — early twenties, reads as a recent art-school graduate",
+          "face": "Oval face, winter-pale warm-beige skin, dark brown eyes with tired violet shadows beneath them in the early scenes, faint freckles across the nose, thick straight dark eyebrows, no visible makeup, small chapped-lip bite mark on the lower lip",
+          "hair": "Jet-black, blunt-cut to collarbone length with a grown-out curtain fringe; worn loose and repeatedly tucked behind her right ear while drawing; slightly greasy and flattened in the night scenes",
+          "clothing": "Core outfit, identical in every flat scene for continuity: an oversized charcoal-grey ribbed wool jumper with stretched cuffs pushed to the elbows, a white crew-neck t-shirt visible at the collar, black straight-leg jeans with a worn left knee, thick ochre-yellow wool socks, no shoes indoors. Deliberate changes: in scene 3's in-bed night shots the jumper is off, leaving the white t-shirt; in scene 7 (library) she adds her olive-green padded jacket (OBJ-10) and white low-top trainers with grey-slushed soles; in scene 8 she is back in the core outfit and the jacket hangs on his chair.",
+          "accessories": "Two small silver hoop earrings in the left ear, one in the right; a black elastic hair tie worn on the left wrist; a persistent grey-black ink smudge on the side of her right middle finger; short unpainted fingernails, right thumbnail slightly ink-stained",
+          "body": "165 cm, slight build, narrow shoulders that sit hunched and curled inward over the table in scenes 1–5 and visibly settle back and straighten from scene 6 onward; precise, economical hand movements — she is right-handed",
+          "demeanour": "Contained and quiet; grief expressed as avoidance, not tears — eyes that slide past the drawer rather than at it. Restless small rituals (two mugs down, one back up). During the forgery montage: clenched-jaw focus. From scene 6: unhesitating, steady-handed, breathing visibly slower; by scene 8 she moves through the room like someone living in it again."
+        }
+      ],
+      "animal_references": [],
+      "object_references": [
+        {
+          "id": "OBJ-1",
+          "name": "The unfinished zine page (panel six)",
+          "shape": "A single A4 sheet of heavyweight off-white cartridge paper carrying a hand-ruled six-panel comic grid (2 columns × 3 rows) with hand-inked panel borders; slight cockle/wave in the paper from brush ink",
+          "colour": "Off-white paper; velvet-black brush ink in panels one to five; panel six (bottom-right) half-inked, its right half bare paper with faint graphite undersketch visible",
+          "condition": "Pristine but interrupted: five panels fully inked in bold, confident brush strokes; in panel six a single brush line runs out mid-stroke, tapering into white paper where the hand lifted and never returned",
+          "distinctive_marks": "Theo's tiny corner-flick signature mark in the lower-right corner of panel five; a faint pale coffee ring in the lower-left margin; one soft crease across the top-left corner from the drawer",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken out of the drawer and taped flat to the kitchen table with masking tape at its top corners, a scrap practice sheet (OBJ-8) taped beside it"
+            },
+            {
+              "scene_number": 6,
+              "change": "Panel six completed — not in brush, but in Mia's thin scratchy 0.3 mm fineliner lines answering his half-drawn figure; the seam where velvet brush-black meets wiry pen line runs visibly down the middle of the panel"
+            },
+            {
+              "scene_number": 7,
+              "change": "Masking tape removed; page laid face down on the library photocopier glass — physically unchanged, now the master for the copies"
+            },
+            {
+              "scene_number": 8,
+              "change": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+            }
+          ],
+          "role": "The story's central object: the last mark Theo's hands ever made, which Mia nearly forges and finally answers — the visible seam in panel six is the film's closing image",
+          "state_in_scene": "Pinned flat to the wall above the kitchen table with a single brass drawing pin through the top margin"
+        },
+        {
+          "id": "OBJ-9",
+          "name": "The finished zine copies",
+          "shape": "A fresh stack of about twenty A5 zines, folded from warm new photocopies, each bound with two side staples",
+          "colour": "Crisp bright white paper, dense black toner; the panel-six seam of brush-black meeting thin pen line legible on the final page of every copy",
+          "condition": "Brand new, warm from the copier, squared into a neat stack",
+          "distinctive_marks": "Two staples through every spine — 'two staples through pages made by two different hands'; the top copy hand-addressed to a friend in Mia's scratchy fineliner",
+          "state_changes": [
+            {
+              "scene_number": 7,
+              "change": "Created: copies fill the copier tray, are squared, folded and stapled twice each"
+            },
+            {
+              "scene_number": 8,
+              "change": "Stacked by the flat's front door ready to be given away, the addressed copy on top"
+            }
+          ],
+          "role": "Grief converted into circulation — the zine returned to what a zine is for",
+          "state_in_scene": "Stacked by the front door ready to be given away, the top copy hand-addressed to a friend in her scratchy fineliner"
+        },
+        {
+          "id": "OBJ-10",
+          "name": "Mia's jacket",
+          "shape": "A hip-length padded jacket with a high collar and horizontal quilting",
+          "colour": "Olive green with matte black zip and slightly greyed, worn cuffs",
+          "condition": "Everyday-worn, lived in",
+          "distinctive_marks": "A small grey-black ink smudge on the right cuff",
+          "state_changes": [
+            {
+              "scene_number": 7,
+              "change": "Worn by Mia to and inside the library"
+            },
+            {
+              "scene_number": 8,
+              "change": "Hangs on the back of Theo's chair at the kitchen table — the first thing of hers ever to occupy his side"
+            }
+          ],
+          "role": "The final image's quiet second signal: the room is being lived in again",
+          "state_in_scene": "Hanging on the back of Theo's bentwood chair — the first thing of hers ever to occupy his side of the table"
+        },
+        {
+          "id": "OBJ-2",
+          "name": "Theo's brush",
+          "shape": "A short-handled size-4 round sable ink brush, about 18 cm long, with a fine tapered point and a brass ferrule",
+          "colour": "Dark oxblood-lacquered wooden handle, worn through to pale bare wood at the grip; tarnished brass ferrule with a dried black ink crust at its base",
+          "condition": "Well-used and cared for: bristles still holding a point, handle end lightly chewed and nicked",
+          "distinctive_marks": "The bare-wood worn patch at the grip and the chewed handle end; dried ink drips down one side of the handle",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "Taken from his pen jar (OBJ-4) for the first time since his death; loaded with ink repeatedly during the imitation montage"
+            },
+            {
+              "scene_number": 5,
+              "change": "Set down gently on the table exactly parallel to the zine page — laid to rest, not thrown — and never picked up again"
+            },
+            {
+              "scene_number": 8,
+              "change": "Back in his jar on the table, bristles up, among his other brushes"
+            }
+          ],
+          "role": "Theo's hand made tangible; the instrument of the near-forgery, retired in the story's turning point",
+          "state_in_scene": "Back in his jar, bristles up, among his other brushes"
+        },
+        {
+          "id": "OBJ-4",
+          "name": "The two pen jars",
+          "shape": "Two identical repurposed glass jam jars, about 12 cm tall, standing side by side at the centre of the kitchen table, tools bristle-up",
+          "colour": "Clear glass. His jar: worn brushes with dark lacquered handles and dried black ink drips run down the outside glass. Her jar: matte-black fineliners, grey pencils, one mustard-washi-banded pen, clean glass",
+          "condition": "Both full and undisturbed at story start; a fine film of dust on the rim of his jar only",
+          "distinctive_marks": "The dried ink drips fossilised down the outside of his jar; the dust on his rim versus the clean rim of hers",
+          "state_changes": [
+            {
+              "scene_number": 4,
+              "change": "His jar disturbed for the first time — the sable brush (OBJ-2) taken from it, leaving a visible gap in the bristle silhouette"
+            }
+          ],
+          "role": "The two-person table in miniature: matched containers, unmatched tools, one frozen in time",
+          "state_in_scene": "Side by side at the centre of the table; his jar's bristle silhouette complete again"
+        }
+      ],
+      "location_reference": {
+        "id": "LOC-1",
+        "name": "Mia's flat — kitchen table corner",
+        "description": "One corner of a small first flat in a city: a compact open kitchen/living room, shot so close the wider room barely exists. Fixed facts: a small square wooden kitchen table with a warm honey-toned, scuffed top, set against the wall under the room's single sash window; a shallow drawer built into the table on the far ('his') side. Two mismatched chairs face each other across it — Mia's a plain painted-black kitchen chair, Theo's a curved-back bentwood chair with a worn cane seat. On the tabletop: the two glass pen jars side by side at the centre, a paint-stained canvas placemat on his side and a clean grey one on hers, an anglepoise-style table lamp with a dented brass shade clamped to the table's window corner. Behind the table, open wooden shelves and a two-door wall cupboard holding the mugs; a strip of worktop with a kettle; radiator under the window with socks drying on it. Across the room, Mia's low bed with rumpled white-and-grey bedding. The front door is visible from the table, with a bare doormat and a spot beside it where things get stacked. Window view: out-of-focus brick of the building opposite and a slice of white winter sky.",
+        "lighting": "The film's core contrast, constant across scenes: cold blue midwinter daylight from the single window versus the one warm tungsten pool of the brass table lamp. Faces and hands are modelled by whichever of the two they lean toward; no overhead light is ever on.",
+        "season": "Midwinter",
+        "weather_default": "Overcast white sky; condensation and a thin margin of frost on the lower window panes; occasional slow light snow outside, never settling in view",
+        "time_variants": "Day — flat cold blue window light dominates, lamp off, colours desaturated. Evening — window deepening to slate blue, brass lamp on: a single warm island on the tabletop, the rest of the room falling dark. Night — room fully dark; the only light is the blue-white glow of the phone screen on Mia's face in bed, the drawer gap just legible in the darkness. Dusk (final scene) — deep indigo window and warm lamp balanced for the first time; the room reads settled, neither cold nor dim."
+      },
+      "regeneration_rules": {
+        "must_match": [
+          "OBJ-1 pinned with a single brass drawing pin through the top margin, above the table; all its fixed marks (corner-flick in panel five, coffee ring, creased corner) unchanged",
+          "Theo's brush back in his jar, bristles up — the jar's silhouette whole for the first time since scene 4",
+          "Dusk light: indigo window and lamp amber in balance, per the location bible's dusk variant",
+          "Table axis intact: two chairs still face each other; her olive jacket is the only intrusion onto his side",
+          "Mia in core outfit, ochre socks, no shoes; ink smudge still on her right middle finger"
+        ],
+        "carries_from_previous": "OBJ-9 is the stack made at the library in scene 7, still squared, top copy now addressed. OBJ-1 returned from the library and pinned to the wall — same finished page, same seam. OBJ-10 comes off Mia and onto Theo's chair.",
+        "neighbours": [
+          "scene-007"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "story": "story/final.json",
+    "scenes": [
+      "scenes/scene-001.json",
+      "scenes/scene-002.json",
+      "scenes/scene-003.json",
+      "scenes/scene-004.json",
+      "scenes/scene-005.json",
+      "scenes/scene-006.json",
+      "scenes/scene-007.json",
+      "scenes/scene-008.json"
+    ],
+    "prompts": [
+      "prompts/prompt-001.json",
+      "prompts/prompt-002.json",
+      "prompts/prompt-003.json",
+      "prompts/prompt-004.json",
+      "prompts/prompt-005.json",
+      "prompts/prompt-006.json",
+      "prompts/prompt-007.json",
+      "prompts/prompt-008.json"
+    ],
+    "continuity_state": "context/continuity-state.json"
+  },
+  "next_module": "image-forge"
+}

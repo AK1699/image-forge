@@ -1,0 +1,16 @@
+{
+  "name": "image-forge",
+  "version": "0.1.0",
+  "description": "Scene image generation: consumes the Story Forge package contract, produces validated traceable scene images and the image package for downstream modules.",
+  "stages": [
+    {
+      "id": "generate-images",
+      "type": "exec",
+      "command": "python3 -m imageforge run",
+      "reads": ["reports/package.json"],
+      "writes": ["images/manifest.json", "reports/image-package.json"],
+      "schema": "image-manifest.schema.json",
+      "schemas": ["image-manifest.schema.json", "image-package.schema.json"]
+    }
+  ]
+}
