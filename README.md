@@ -59,4 +59,20 @@ Ingested images get the same validation, traceability (provider `manual`),
 manifest and image package as automated generation — downstream modules see
 no difference.
 
+## Captioned stills
+
+```bash
+.venv/bin/python -m imageforge captions <project_dir> [--font path.ttf]
+```
+
+Burns each scene's caption onto its image (lower third, wrapped,
+shrink-to-fit, handwritten-style font with a paper-cream halo) into
+`images/captioned/` — a complete in-order sequence (caption-free scenes are
+copied through). Font: Bradley Hand by default, Tamil MN automatically for
+Tamil text. Requires the local venv (`python3 -m venv .venv &&
+.venv/bin/pip install Pillow`); Tamil/complex scripts also need
+`brew install fribidi` for correct shaping. This is a preview/deliverable of
+the caption overlay — video-forge still receives clean images plus caption
+text for timed overlays later.
+
 Tests: `python3 -m unittest discover tests` (stdlib only).

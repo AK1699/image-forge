@@ -11,7 +11,7 @@ Usage:
 import argparse
 import sys
 
-from . import manual, pipeline
+from . import captions, manual, pipeline
 from .errors import PackageInvalid, blockers
 from .package_io import load_package
 
@@ -67,6 +67,13 @@ def cmd_ingest(args):
             print(f"  ✗ {rec['scene_id']}: " + "; ".join(f"{c['check']} ({c['detail']})" for c in fails))
 
 
+def cmd_captions(args):
+    out_dir, count, warnings = captions.burn(args.project_dir, args.font)
+    print(f"✓ captioned {count} scene(s) → {captions.CAPTIONED_DIR}/ (uncaptioned scenes copied through)")
+    for w in warnings:
+        print(f"  ⚠ {w}")
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(prog="imageforge")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -86,6 +93,10 @@ def main(argv=None):
     p.add_argument("project_dir")
     p.add_argument("--scene", default=None, help="ingest only this scene_id (manual regeneration)")
     p.set_defaults(func=cmd_ingest)
+    p = sub.add_parser("captions")
+    p.add_argument("project_dir")
+    p.add_argument("--font", default=None, help="path to a .ttf/.ttc to use for every caption")
+    p.set_defaults(func=cmd_captions)
     args = parser.parse_args(argv)
     try:
         args.func(args)

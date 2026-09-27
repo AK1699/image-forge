@@ -211,6 +211,43 @@ class TestManualWorkflow(unittest.TestCase):
         self.assertTrue(any(i.code == "image-missing" for i in ctx.exception.issues))
 
 
+try:
+    import PIL  # noqa: F401
+    HAVE_PIL = True
+except ImportError:
+    HAVE_PIL = False
+
+
+@unittest.skipUnless(HAVE_PIL, "Pillow not installed (use image-forge/.venv)")
+class TestCaptions(unittest.TestCase):
+    def test_burn_captions(self):
+        from imageforge import captions
+        from imageforge.providers.mock import write_png
+        tmp = make_project()
+        try:
+            package = json.loads(FIXTURE.read_text())
+            ip = {"images": []}
+            for s in package["scenes"][:3]:
+                f = f"images/{s['scene_id']}.png"
+                (tmp / "images").mkdir(exist_ok=True)
+                write_png(tmp / f, 540, 960, (238, 231, 216))
+                ip["images"].append({"scene_id": s["scene_id"], "file": f,
+                                     "caption": s["caption"]})
+            ip["images"][1]["caption"] = ""  # copy-through path
+            (tmp / "reports" / "image-package.json").write_text(json.dumps(ip))
+            out_dir, count, _ = captions.burn(tmp)
+            self.assertEqual(count, sum(1 for r in ip["images"] if r["caption"].strip()))
+            for r in ip["images"]:
+                self.assertTrue((out_dir / f"{r['scene_id']}.png").exists())
+            # captioned image differs from source; copy-through is identical
+            src0 = (tmp / ip["images"][0]["file"]).read_bytes()
+            self.assertNotEqual(src0, (out_dir / "scene-001.png").read_bytes())
+            src1 = (tmp / ip["images"][1]["file"]).read_bytes()
+            self.assertEqual(src1, (out_dir / "scene-002.png").read_bytes())
+        finally:
+            shutil.rmtree(tmp)
+
+
 class TestErrorPaths(unittest.TestCase):
     def test_run_refuses_invalid_package(self):
         tmp = make_project(lambda p: p["scenes"].pop(0))
