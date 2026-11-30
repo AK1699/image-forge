@@ -32,4 +32,7 @@ def get_provider(name):
     if name == "mock":
         from .mock import MockProvider
         return MockProvider()
-    raise ValueError(f"unknown provider '{name}' (available: mock)")
+    if name == "flux":
+        from .flux import FluxProvider
+        return FluxProvider()
+    raise ValueError(f"unknown provider '{name}' (available: mock, flux)")
