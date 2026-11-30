@@ -49,11 +49,13 @@ class FluxProvider(ImageProvider):
         return int(hashlib.sha256(identity.encode()).hexdigest()[:8], 16)
 
     def _prompt(self, job):
-        prompt = job["effective_prompt"]
-        neg = (job.get("negative_prompt") or "").strip()
-        if neg:
-            prompt = f"{prompt}\n\nAvoid: {neg}"
-        return prompt
+        # FLUX schnell is guidance-distilled: it has no classifier-free guidance,
+        # so it cannot act on a negative prompt — and naming banned concepts
+        # (e.g. "photorealism") in an "Avoid:" clause tends to *trigger* them.
+        # Style/subject locking is carried entirely by the positive prompt
+        # (image-forge leads it with the authoritative STYLE + CONSISTENT
+        # SUBJECTS header), so we send that verbatim and ignore the negative.
+        return job["effective_prompt"]
 
     def validate_capabilities(self, requirements):
         gaps = []
@@ -72,6 +74,10 @@ class FluxProvider(ImageProvider):
         width, height = _dims(job["aspect_ratio"])
         out_path = Path(out_path)
         out_path.parent.mkdir(parents=True, exist_ok=True)
+        # mflux-generate auto-suffixes (scene-001_1.png, _2.png …) rather than
+        # overwriting an existing --output path, which would silently strand a
+        # regeneration. Clear the target first so it writes exactly out_path.
+        out_path.unlink(missing_ok=True)
         cmd = [
             str(_MFLUX),
             "--model", "schnell",

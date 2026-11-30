@@ -50,7 +50,9 @@ def plan_job(package, scene, attempt):
     """Build the generation job for one scene: authority check, deterministic
     prompt correction, full traceability identity."""
     issues, corrections = authority.check_scene(scene)
-    effective_prompt, corrected = authority.build_effective_prompt(scene, corrections)
+    visual_bible = package.get("visual_bible", {})
+    effective_prompt, corrected = authority.build_effective_prompt(
+        scene, corrections, visual_bible)
     pv = prompt_version(scene)
     return {
         "generation_id": f"{package['project_id']}-{scene['scene_id']}-g{attempt:02d}",
@@ -64,7 +66,8 @@ def plan_job(package, scene, attempt):
         "aspect_ratio": scene["aspect_ratio"],
         "effective_prompt": effective_prompt,
         "prompt_corrected": corrected,
-        "negative_prompt": scene["negative_prompt"],
+        "negative_prompt": authority.merge_negatives(
+            scene["negative_prompt"], visual_bible),
         "authority_issues": [i.to_dict() for i in issues],
         "authority_corrections": corrections,
     }, issues
