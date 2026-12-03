@@ -35,4 +35,7 @@ def get_provider(name):
     if name == "flux":
         from .flux import FluxProvider
         return FluxProvider()
-    raise ValueError(f"unknown provider '{name}' (available: mock, flux)")
+    if name == "comfyui":
+        from .comfyui import ComfyUIProvider
+        return ComfyUIProvider()
+    raise ValueError(f"unknown provider '{name}' (available: mock, flux, comfyui)")

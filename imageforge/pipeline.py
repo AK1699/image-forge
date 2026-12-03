@@ -130,11 +130,29 @@ def generate_scene(project_dir, package, scene, provider, attempt=1):
     image_rel = f"{IMAGES_DIR}/{scene['scene_id']}.png"
     out_path = project_dir / image_rel
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    meta = (provider.regenerate if attempt > 1 else provider.generate)(job, out_path)
-    job["generated_at"] = _now()
-    job["output"] = {**meta, "file": image_rel, "sha256": _sha256_file(out_path)}
-    job["validation"] = validate_output(out_path, meta, job)
-    _save_json(project_dir / JOBS_DIR / f"{job['generation_id']}.json", job)
+    job_file = project_dir / JOBS_DIR / f"{job['generation_id']}.json"
+    prior = None
+    if (attempt == 1 and out_path.exists() and out_path.stat().st_size > 0
+            and job_file.exists()):
+        with open(job_file) as f:
+            prior = json.load(f)
+        # Only resume if the SAME provider produced the existing image. A
+        # resume is for an interrupted batch (e.g. a long FLUX run that hit the
+        # stage timeout) — reuse those scenes so a re-run only fills the gaps.
+        # But if the provider changed (mock -> comfyui, flux -> comfyui, …) the
+        # on-disk image is stale: regenerate it rather than silently keeping the
+        # old one. (This was the silent skip-on-existing bug.)
+        if prior.get("output", {}).get("provider") != provider.name:
+            prior = None
+    if prior is not None:
+        job = prior
+        meta = job["output"]
+    else:
+        meta = (provider.regenerate if attempt > 1 else provider.generate)(job, out_path)
+        job["generated_at"] = _now()
+        job["output"] = {**meta, "file": image_rel, "sha256": _sha256_file(out_path)}
+        job["validation"] = validate_output(out_path, meta, job)
+        _save_json(job_file, job)
     return {
         "scene_id": scene["scene_id"],
         "scene_number": scene["scene_number"],
